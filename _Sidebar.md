@@ -4,7 +4,7 @@
   * 多线程基础
   * 常用多线程工具 
 * mysql
-  * mysql优化必备之explain
+  * sql优化必备之explain
   * 表设计技巧
   * 索引相关
   * 事务原理
