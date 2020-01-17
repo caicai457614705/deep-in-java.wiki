@@ -1,17 +1,17 @@
 * java基础
-  * HashMap
-  * ConcurrentHashMap
-  * 多线程基础
-  * 常用多线程工具 
+  * [HashMap](https://github.com/caicai457614705/developer-guide/wiki/HashMap)
+  * [ConcurrentHashMap](https://github.com/caicai457614705/developer-guide/wiki/ConcurrentHashMap)
+  * [多线程基础](https://github.com/caicai457614705/developer-guide/wiki/多线程基础)
+  * [常用多线程类](https://github.com/caicai457614705/developer-guide/wiki/常用多线程类) 
 * mysql
-  * sql优化必备之explain
+  * [sql优化必备之explain](https://github.com/caicai457614705/developer-guide/wiki/sql优化必备之explain) 
   * 表设计技巧
   * 索引相关
   * 事务原理
   * 事务隔离级别和传播级别 
   * 分布式事务
 * redis
-  * 常用数据结构和场景
+  * [常用数据结构和场景](https://github.com/caicai457614705/developer-guide/wiki/常用数据结构和场景) 
   * 缓存穿透
   * 缓存雪崩
   * 集群实践
