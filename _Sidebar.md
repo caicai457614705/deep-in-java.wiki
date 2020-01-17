@@ -1,6 +1,6 @@
 * java基础
-  * hashmap
-  * concurrentHashMap
+  * HashMap
+  * ConcurrentHashMap
   * 多线程基础
   * 常用多线程工具 
 * mysql
@@ -32,7 +32,7 @@
   * 如何排查内存溢出
   * GC算法和适应场景
 * 日志体系
-  * requestId串联日志
+  * RequestId串联日志
   * ELK搭建
   * logstash使用
   * kibana使用和图表配置
