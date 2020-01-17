@@ -1,1 +1,0 @@
-1. [sql优化必备之explain](https://github.com/caicai457614705/developer-guide/wiki/sql%E4%BC%98%E5%8C%96%E5%BF%85%E5%A4%87%E4%B9%8Bexplain)
