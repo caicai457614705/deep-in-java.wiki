@@ -10,7 +10,7 @@
   * [事务原理](https://github.com/caicai457614705/developer-guide/wiki/事务原理)
   * [事务隔离级别和传播级别 ](https://github.com/caicai457614705/developer-guide/wiki/事务隔离级别和传播级别)
   * [分布式事务](https://github.com/caicai457614705/developer-guide/wiki/分布式事务)
- * redis
+* redis
   * [常用数据结构和场景](https://github.com/caicai457614705/developer-guide/wiki/常用数据结构和场景)
   * [缓存穿透](https://github.com/caicai457614705/developer-guide/wiki/缓存穿透)
   * [缓存雪崩](https://github.com/caicai457614705/developer-guide/wiki/缓存雪崩)
