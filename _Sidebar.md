@@ -44,3 +44,6 @@
   * [dubbo负载均衡策略](https://github.com/caicai457614705/developer-guide/wiki/dubbo负载均衡策略)
 * 大数据场景解决方案
   * [分库分表和数据库异构](https://github.com/caicai457614705/developer-guide/wiki/分库分表和数据库异构)
+  * [分治法](https://github.com/caicai457614705/developer-guide/wiki/分治法)
+  * [位图法](https://github.com/caicai457614705/developer-guide/wiki/位图法)
+  * [Bloom Filter](https://github.com/caicai457614705/developer-guide/wiki/Bloom Filter)
