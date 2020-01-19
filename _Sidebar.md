@@ -5,8 +5,8 @@
   * [常用多线程类](https://github.com/caicai457614705/developer-guide/wiki/常用多线程类) 
 * mysql
   * [sql优化必备之explain](https://github.com/caicai457614705/developer-guide/wiki/sql优化必备之explain) 
-  * 表设计技巧
-  * 索引相关
+  * [表设计技巧](https://github.com/caicai457614705/developer-guide/wiki/表设计技巧)
+  * [索引相关](https://github.com/caicai457614705/developer-guide/wiki/索引相关)
   * 事务原理
   * 事务隔离级别和传播级别 
   * 分布式事务
