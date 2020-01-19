@@ -1,6 +1,6 @@
 * java基础
-  * [hashmap](https://github.com/caicai457614705/developer-guide/wiki/hashmap)
-  * [concurrentHashMap](https://github.com/caicai457614705/developer-guide/wiki/concurrentHashMap)
+  * [HashMap](https://github.com/caicai457614705/developer-guide/wiki/HashMap)
+  * [ConcurrentHashMap](https://github.com/caicai457614705/developer-guide/wiki/ConcurrentHashMap)
   * [多线程基础](https://github.com/caicai457614705/developer-guide/wiki/多线程基础)
   * [常用多线程工具 ](https://github.com/caicai457614705/developer-guide/wiki/常用多线程工具)
 * mysql
@@ -36,7 +36,7 @@
   * [ELK搭建](https://github.com/caicai457614705/developer-guide/wiki/ELK搭建)
   * [logstash使用](https://github.com/caicai457614705/developer-guide/wiki/logstash使用)
   * [kibana使用和图表配置](https://github.com/caicai457614705/developer-guide/wiki/kibana使用和图表配置)
-* springboot
+* SpringBoot
   * [自动配置原理解析](https://github.com/caicai457614705/developer-guide/wiki/自动配置原理解析)
   * [自己编写配置类](https://github.com/caicai457614705/developer-guide/wiki/自己编写配置类)
 * dubbo
