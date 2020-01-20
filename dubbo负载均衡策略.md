@@ -1,7 +1,7 @@
 ## 负载均衡简介
 Dubbo内置了4种负载均衡策略:
 - RandomLoadBalance:  
-随机负载均衡。随机的选择一个。是Dubbo的默认负载均衡策略。
+随机负载均衡。随机的选择一个。是Dubbo的 **默认** 负载均衡策略。
 - RoundRobinLoadBalance:  
 轮询负载均衡。轮询选择一个。
 - LeastActiveLoadBalance:  
